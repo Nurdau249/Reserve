@@ -1,0 +1,77 @@
+QWidget { font: 13px "Segoe UI"; color:#263b2e; background:#f7f8f4; }
+QLabel { background:transparent; }
+QScrollArea, QStackedWidget { border:0; }
+QFrame#sidebar { background:#fff; border-right:1px solid #e4e9dd; }
+QFrame#topbar { background:#fff; border-bottom:1px solid #e4e9dd; }
+QLabel#brand { font:bold 35px "Segoe UI"; color:#214b3b; }
+QLabel#heading { font:600 28px "Segoe UI"; color:#243a2c; }
+QLabel#section { font:600 19px "Segoe UI"; }
+QLabel#eyebrow { color:#8b987e; font:bold 9px "Segoe UI"; letter-spacing:1px; }
+QLabel#micro, QLabel#footer { color:#96a188; font:10px "Segoe UI"; }
+QLabel#muted { color:#859477; font:12px "Segoe UI"; }
+QLabel#body { font:13px "Segoe UI"; color:#647b53; }
+QLabel#connection { color:#7d9469; font:11px "Segoe UI"; }
+QFrame#sideNote { background:#f0f4e7; border:1px solid #e2e9d5; border-radius:12px; }
+QLabel#noteTitle { font:22px Georgia; color:#4c6940; }
+QPushButton { border:1px solid #dde6d3; border-radius:7px; padding:10px 14px; background:#fff; color:#567348; font-weight:500; }
+QPushButton:hover { background:#edf4e4; border-color:#afc497; }
+QPushButton:pressed { background:#dfeacc; }
+QPushButton:focus { border:1px solid #87a66b; }
+QPushButton:disabled { color:#a8b09f; background:#f0f2eb; border-color:#e7ebdf; }
+QPushButton#primary { background:#214b3b; color:white; border-color:#214b3b; padding:12px 18px; }
+QPushButton#primary:hover { background:#143d2c; }
+QPushButton#primary:disabled { background:#6d8775; color:#e6eddf; }
+QPushButton#lime { background:#e2efb7; color:#36552e; border:0; padding:11px 17px; }
+QPushButton#nav { text-align:left; border:0; background:transparent; padding:13px 12px; }
+QPushButton#nav:checked { background:#e5efdc; color:#244e36; font-weight:600; }
+QPushButton#nav:hover { background:#eef4e8; }
+QPushButton#chip { padding:8px 12px; font:11px "Segoe UI"; }
+QPushButton#chip:checked { background:#214b3b; color:white; border-color:#214b3b; }
+QPushButton#account { text-align:left; background:#f5f7f0; border:0; padding:13px 10px; }
+QPushButton#icon { padding:8px; border:0; background:transparent; }
+QPushButton#textButton, QPushButton#dangerText { border:0; background:transparent; padding:7px 3px; font:12px "Segoe UI"; }
+QPushButton#dangerText { color:#ab7056; }
+QFrame#card { background:#fff; border:1px solid #e2e8d9; border-radius:12px; }
+QPushButton#cardTitle { font:600 14px "Segoe UI"; border:0; background:transparent; padding:0; text-align:left; color:#314b35; }
+QPushButton#favorite { border:0; background:#fffffff0; color:#bc755b; border-radius:15px; font:21px "Segoe UI Symbol"; padding:0; }
+QLabel#badge { background:#fffffff0; border-radius:4px; padding:4px 7px; color:#5a704b; font:10px "Segoe UI"; }
+QLabel#rating { color:#bc924d; font:600 12px "Segoe UI"; }
+QLabel#address { color:#919f83; font:11px "Segoe UI"; }
+QLabel#price { font:600 14px "Segoe UI"; }
+QPushButton#reserve { background:#eef4e3; border:0; font:11px "Segoe UI"; padding:9px 10px; }
+QLabel#statusBadge { color:#779858; background:#edf5df; border-radius:5px; padding:5px 9px; font:11px "Segoe UI"; }
+QLabel#heroMicro { color:#c1d8a5; font:bold 9px "Segoe UI"; letter-spacing:1px; }
+QLabel#heroTitle { color:white; font:33px Georgia; }
+QLabel#heroSub { color:#c0d2b3; font:12px "Segoe UI"; }
+QFrame#empty { background:#fff; border:1px dashed #dbe5cd; border-radius:12px; }
+QLabel#error { background:#fff1e8; border:1px solid #efccb6; border-radius:6px; color:#ac6949; padding:10px; font:12px "Segoe UI"; }
+QLabel#loginCode { background:#eaf1de; color:#456334; border:1px solid #dce7cb; border-radius:10px; font:30px "Consolas"; padding:22px; }
+QLineEdit, QComboBox, QSpinBox, QDateEdit, QTimeEdit, QTextEdit { background:#fff; border:1px solid #dce5d1; border-radius:7px; padding:10px 12px; min-height:18px; selection-background-color:#dcecc5; }
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus, QDateEdit:focus, QTimeEdit:focus, QTextEdit:focus { border:1px solid #8ea974; }
+QComboBox::drop-down { border:0; width:24px; }
+QComboBox QAbstractItemView { background:white; selection-background-color:#e5efda; selection-color:#33512a; border:1px solid #dae3cd; padding:5px; }
+QStatusBar { background:#f0f3e9; color:#8d9c7c; font:10px "Segoe UI"; border-top:1px solid #e3e9d9; }
+QMenuBar, QMenu { background:white; }
+QMenuBar::item { padding:5px 12px; }
+QMenuBar::item:selected, QMenu::item:selected { background:#e7efde; }
+QMenu::item { padding:8px 22px; }
+QScrollBar:vertical { background:#f3f5ee; width:10px; margin:0; }
+QScrollBar::handle:vertical { background:#d1dcc4; border-radius:4px; min-height:35px; }
+QScrollBar::add-line:vertical,QScrollBar::sub-line:vertical { height:0; }
+QCheckBox { spacing:8px; font:12px "Segoe UI"; }
+QDialog, QMessageBox { background:#f7f8f4; }
+QPushButton#seat { background:#e7f3da; border:1px solid #b5d197; color:#2f5a2a; text-align:center; padding:8px; }
+QPushButton#seat:hover { background:#d9ecc5; }
+QPushButton#seat:checked { background:#214b3b; color:white; border-color:#214b3b; }
+QPushButton#seatBusy, QPushButton#seatBusy:disabled { background:#f7e4dc; border:1px solid #e8c3b4; color:#b0644a; padding:8px; }
+QPushButton#seatSmall, QPushButton#seatSmall:disabled { background:#eeeee9; border:1px solid #deded6; color:#a5a89c; padding:8px; }
+QPushButton#kaspi { background:#f14635; color:white; border:0; padding:13px 18px; font-weight:600; }
+QPushButton#kaspi:hover { background:#d93a2a; }
+QPushButton#kaspi:disabled { background:#e9a39b; color:#fff4f2; }
+QLabel#timer { background:#fff6e0; border:1px solid #f0dca6; border-radius:6px; color:#8a6a1c; padding:9px 12px; font:600 13px "Segoe UI"; }
+QLabel#paidBadge { color:#2f6b3a; background:#e1f3df; border-radius:5px; padding:5px 9px; font:11px "Segoe UI"; }
+QLabel#pendingBadge { color:#8a6a1c; background:#fff2cc; border-radius:5px; padding:5px 9px; font:11px "Segoe UI"; }
+QFrame#aiBot { background:#fff; border:1px solid #e2e8d9; border-radius:12px; }
+QFrame#aiUser { background:#214b3b; border-radius:12px; }
+QLabel#aiBotText { font:13px "Segoe UI"; color:#263b2e; }
+QLabel#aiUserText { font:13px "Segoe UI"; color:#ffffff; }

@@ -1,0 +1,11 @@
+Reservo includes Python and Qt for Python / PySide6.
+
+Python: https://docs.python.org/3/license.html
+Qt for Python / PySide6: LGPL-3.0, GPL-3.0 or commercial terms.
+https://doc.qt.io/qtforpython-6/licenses.html
+https://code.qt.io/cgit/pyside/pyside-setup.git/
+https://www.gnu.org/licenses/lgpl-3.0.html
+
+The Python source distribution includes instructions to rebuild Reservo
+with a modified or replacement compatible Qt / PySide6 installation.
+Bundled restaurant photos originate from Unsplash.
